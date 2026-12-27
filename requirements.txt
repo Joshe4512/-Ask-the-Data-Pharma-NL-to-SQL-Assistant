@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+duckdb
+faker
+google-genai
+python-dotenv
